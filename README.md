@@ -1,6 +1,8 @@
-# rawbytedev Portfolio
+# Hi I'm @rawbytedev
+
 
 [![Stack Overflow Reputation](https://img.shields.io/stackexchange/stackoverflow/r/17820892?style=flat-square&logo=stackoverflow)](https://stackoverflow.com/users/17820892)  
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rawbytedev&theme=dark)
 [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rawbytedev&show_icons=true&theme=dark)](https://github.com/rawbytedev)  
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rawbytedev&layout=donut&theme=radical)](https://github.com/rawbytedev)  
 [![trophy](https://github-profile-trophy.vercel.app/?username=rawbytedev&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
