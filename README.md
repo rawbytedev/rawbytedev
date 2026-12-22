@@ -1,27 +1,18 @@
 # Hi I'm @rawbytedev
 
-
-[![Stack Overflow Reputation](https://img.shields.io/stackexchange/stackoverflow/r/17820892?style=flat-square&logo=stackoverflow)](https://stackoverflow.com/users/17820892)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rawbytedev&theme=dark)
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rawbytedev&show_icons=true&theme=dark)](https://github.com/rawbytedev)  
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rawbytedev&layout=donut&theme=radical)](https://github.com/rawbytedev)  
-[![trophy](https://github-profile-trophy.vercel.app/?username=rawbytedev&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
 ## Summary
 
-I’m a systems-oriented developer passionate about building custom data formats, hashing utilities, and modular tools that solve real-world problems. My hands-on experimentation in Python and Go ranges from a bespoke hashing library to a custom encoding format.
+I’m a systems-oriented developer passionate about building custom data formats, hashing utilities, and modular tools that solve real-world problems.
 
 ---
 
 ## Skills
 
-- **Languages:** Python, Go, C#  
+- **Languages:** Python, Go, C#, C/C++, typescript
 - **Cryptography & Hashing:** custom hash utilities, hash-cracking techniques  
-- **Data Formats & Encoding:** bespoke binary/text formats, integrity checks  
+- **Data Formats & Encoding:** binary/text formats, integrity checks  
 - **Concurrency & Performance:** threading, goroutines, profiling, benchmarks  
-- **Tooling & CLI:** command-line interfaces, utility scripting, Gists  
+- **Tooling & CLI:** command-line interfaces, utility scripting
 
 ---
 
